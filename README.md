@@ -1,7 +1,7 @@
 # ivdiag 1.0.0
 
-Chenzhao Li, Zhejiang University of Technology, lichenzhao@zjut.edu.cn  
-MIT license · Stata 16 or later · official Stata and Mata only
+Chenzhao Li (lichenzhao@zjut.edu.cn) and Weihao Chi, Zhejiang University of Technology  
+MIT license (Copyright (c) 2026 Chenzhao Li) · Stata 16 or later · official Stata and Mata only
 
 Estimate a single-endogenous-variable model directly or read a fitted 2SLS model.
 

@@ -1,7 +1,9 @@
 v 3
 d ivdiag: Weak-instrument inference and exclusion diagnostics
 d Version 1.0.0, requires Stata 16.0
-d Chenzhao Li, Zhejiang University of Technology, lichenzhao@zjut.edu.cn
+d Author: Chenzhao Li, Zhejiang University of Technology
+d Author: Weihao Chi, Zhejiang University of Technology
+d Support: email lichenzhao@zjut.edu.cn
 d Distribution-Date: 20261230
 d License: MIT
 f ivdiag.ado

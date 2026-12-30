@@ -1,5 +1,5 @@
 *! ivdiag 1.0.0  30dec2026
-*! Chenzhao Li, Zhejiang University of Technology
+*! Chenzhao Li and Weihao Chi, Zhejiang University of Technology
 /*
 MIT License
 

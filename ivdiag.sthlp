@@ -132,5 +132,8 @@ Journal of Business & Economic Statistics 31: 358-369.{p_end}
 Variable Estimates in Political Science? Political Analysis.{p_end}
 {pstd}van Kippersluis and Rietveld (2018). Beyond plausibly exogenous.
 The Econometrics Journal 21: 316-331.{p_end}
-{pstd}Chenzhao Li, Zhejiang University of Technology, lichenzhao@zjut.edu.cn.
-MIT license. Stata 16 or later.{p_end}
+{title:Authors}
+
+{pstd}Chenzhao Li, Zhejiang University of Technology, lichenzhao@zjut.edu.cn{p_end}
+{pstd}Weihao Chi, Zhejiang University of Technology{p_end}
+{pstd}MIT license. Stata 16 or later.{p_end}
