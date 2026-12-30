@@ -1,0 +1,3 @@
+v 3
+d Weak-instrument inference and exclusion diagnostics
+p ivdiag Weak-instrument inference and exclusion diagnostics

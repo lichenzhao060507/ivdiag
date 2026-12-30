@@ -1,0 +1,6 @@
+# Preserve the exact bytes distributed through Stata.
+*.ado -text
+*.sthlp -text
+*_example.do -text
+*.pkg -text
+stata.toc -text

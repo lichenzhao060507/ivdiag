@@ -1,0 +1,15 @@
+# Local SSC submission drafts and archives
+ssc_submission/
+# Stata logs and temporary test artifacts
+*.log
+*.smcl
+*.dta
+tests/plus/
+tests/get/
+plus/
+.DS_Store
+Thumbs.db
+# Example downloads and simulated data exported by the Stata tests
+tests/other/
+tests/download/
+tests/*.csv
